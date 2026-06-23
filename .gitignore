@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+.pytest_cache/
+app/uploads/
+app/data/
+app/models/*.onnx
+app/models/*.bin
+work/
+outputs/
